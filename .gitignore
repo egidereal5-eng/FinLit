@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+build/
+
+# Logs & caches
+*.log
+.vite/
+coverage/
+
+# Environment & OS files
+.env*
+.DS_Store
+node_modules
